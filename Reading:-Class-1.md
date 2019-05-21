@@ -4,9 +4,11 @@ Taking a test driven approach to coding can also do things for you code itself. 
 
 Tests with jest look like: 
 
-```describe('arithmetic module\'s add function', () => {
-     it('Should not take strings', () => {
-       let add = arithmetic.add([faker.random.word(), faker.random.word()]);
-       expect(add).toBeNull();
-     });
-   });```
+```
+describe('arithmetic module\'s add function', () => {
+  it('Should not take strings', () => {
+    let add = arithmetic.add([faker.random.word(), faker.random.word()]);
+    expect(add).toBeNull();
+  });
+});
+```
