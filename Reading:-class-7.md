@@ -1,8 +1,8 @@
 Notes:
 
-#Express router
+Express router
 
-##Router:
+Router:
 - Router is like a mini express application which provides:
   - .use
   - .get
@@ -36,7 +36,7 @@ Notes:
     and API routes.
   - This also allows applications to be more modular and flexible.
 
-##Middleware:
+Middleware:
 - Route middleware in express is a way to do something before a request is processed.
   - Things like checking if user is authenticated, logging data, etc.
 
@@ -70,7 +70,7 @@ Notes:
 
 - The order in which you place your middleware is the order they will run
 
-##Defining multiple routes:
+Defining multiple routes:
 - You can define multiple routes for one path using app.route()
 
 - Example:
