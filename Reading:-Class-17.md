@@ -14,7 +14,7 @@ Backend events examples:
   2. We take an action on that specific element
   3. DOM/jQuery emits the event
 
--  Emitting event on back end:
+- Emitting event on back end:
   1. Register handler to a custom event
   2. emit event using .emit() method
 
