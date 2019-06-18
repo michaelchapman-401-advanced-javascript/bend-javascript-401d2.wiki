@@ -7,7 +7,7 @@ Backend events examples:
   2. an error occurs
   3. someone signs in
   4. a response is sent back to the user
-  !! Anything is worthy of emitting an event !!
+  - Anything is worthy of emitting an event
 
 - Emitting event on front end:
   1. Register handler to an event on specific element
