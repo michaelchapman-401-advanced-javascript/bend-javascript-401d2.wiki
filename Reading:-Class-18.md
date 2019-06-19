@@ -36,3 +36,5 @@ socket.on('testEvent', data => console.log(data.param);
 ```
 - Event emitting works both ways, therefore the client could also emit an event to the server
 
+- There are other ways to use socket.io as well. For example you can also create nameSpaces for your sockets and within nameSpaces you can create rooms. 
+  - These are used to separate concerns so that sockets connections and listeners don't listen to the wrong connections therefore you can have more control over your application.
