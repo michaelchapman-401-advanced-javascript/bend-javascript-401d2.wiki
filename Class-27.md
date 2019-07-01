@@ -20,4 +20,5 @@
   * Just like with regular tests, you should use accurate naming conventions and descriptions in order for reviewers to understand what the snapshot is for.
 
 - When a snapshot test runs, jest creates a snapshot file where it will compare the created reacted tree to. if they match the test will pass, else the test will fail. 
+  * As a bonus, jest utilizes prettier in order to make the snapshots human-readable as well.
 
